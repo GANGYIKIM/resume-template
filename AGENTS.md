@@ -1,6 +1,6 @@
 # 이력서 저장소 안내
 
-Claude Code는 `.claude/rules/`를 알아서 읽는다. 다른 AI는 작업을 시작할 때 `.claude/rules/`의 파일과 아래 "지금 따르는 액션 리스트"에 적힌 파일을 직접 읽는다. "키워드 뽑아줘"라는 요청을 받으면 `.claude/skills/keyword-extractor/SKILL.md`를 읽고 따른다.
+Claude Code는 `.claude/rules/`를 알아서 읽는다. 다른 AI는 작업을 시작할 때 `.claude/rules/`의 파일과 아래 "지금 따르는 액션 리스트"에 적힌 파일을 직접 읽는다. "경력 펼쳐놓기 하자"라는 요청을 받으면 `.claude/skills/career-dump/SKILL.md`를, "키워드 뽑아줘"라는 요청을 받으면 `.claude/skills/keyword-extractor/SKILL.md`를 읽고 따른다.
 
 저장소 루트의 이력서 파일(`이력서_v{n}.md`, `이력서_{분야}_v{n}.md`)을 쓰고 고치는 곳이다. 규칙은 두 가지다.
 
